@@ -1,0 +1,9 @@
+grade = int(input('Введите оценку'))
+count = 0
+
+while 1 <= grade <= 5:
+    if  grade == 5:
+        count += 1
+    grade = int(input('Введите оценку'))
+
+print(count)
