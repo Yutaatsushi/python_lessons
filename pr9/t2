@@ -1,0 +1,12 @@
+name = input("Введите имя")
+count = 0
+started = False
+
+while name != "Левон":
+    if started:
+        count += 1
+    if name == "Александра":
+        started = True
+    name = input("Введите имя")
+
+print(count)
