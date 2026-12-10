@@ -1,0 +1,13 @@
+import random
+s_num = random.randint(1,100)
+attemps = 0
+while True:
+    guess = int(input('Введите число'))
+    attemps += 1
+    if guess < s_num:
+        print('Неверно. Загаданное число выше')
+    elif guess > s_num:
+        print('Неверно. Загаданное число ниже')
+    else:
+        print("Вы угадали")
+        break
