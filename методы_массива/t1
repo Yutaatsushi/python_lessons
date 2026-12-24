@@ -1,0 +1,17 @@
+prices_str = '100 50 200 150 75 300'
+
+prices = [int(n) for n in prices_str.split()]
+
+max_price = max(prices)
+prices.remove(max_price)
+
+dis_price = max_price // 2
+prices.append(dis_price)
+
+prices.sort()
+
+form_prices = ', '.join(str(n) for n in prices)
+print('Цены: ', form_prices)
+
+avg_price = sum(prices) / len(prices)
+print('Средняя цена: ', avg_price)
