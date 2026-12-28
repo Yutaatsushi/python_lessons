@@ -1,0 +1,8 @@
+n = int(input("Введите натуральное число (количество строк): "))
+symb_list = []
+
+for i in range(n):
+    line = input("Введите строку: ")
+    symb_list.extend(line)
+
+print(f"Список всех символов: {symb_list}")
