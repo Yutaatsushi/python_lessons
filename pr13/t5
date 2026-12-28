@@ -1,0 +1,13 @@
+num = input('Введите целые числа через пробел: ')
+
+numbers = [int(x) for x in num.split()]
+
+pair_count = 0
+n = len(numbers)
+
+for i in range(n):
+    for j in range(i + 1, n):
+        if numbers[i] == numbers[j]:
+            pair_count += 1
+
+print(f"В списке найдено совпадающих пар: {pair_count}")
