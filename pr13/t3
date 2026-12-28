@@ -1,0 +1,6 @@
+path = input("Введите путь к файлу в Win: ")
+
+parts = path.split("\\")
+
+for folder in parts:
+    print(folder)
